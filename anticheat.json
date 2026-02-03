@@ -1,0 +1,24 @@
+{
+    "anticheats": [
+        { "name": "Cyber Secure", "resources": ["cybersecure", "cyber-secure", "cyber_secure", "cybersecureac", "cybersecure-ac", "cybersecure_ac"], "confidence": 100 },
+        { "name": "Reason", "resources": ["reason", "reasonac", "reason-ac", "reason_ac", "reasonanticheat", "reason-anticheat", "reason_anticheat"], "confidence": 100 },
+        { "name": "Wolfshield", "resources": ["wolfshield", "wolf-shield", "wolf_shield", "wolfshieldac", "wolfshield-ac", "wolfshield_ac"], "confidence": 100 },
+        { "name": "Electron", "resources": ["electron", "electronac", "electron-ac", "electron_ac", "electronanticheat", "electron-anticheat", "electron_anticheat"], "confidence": 100 },
+        { "name": "Fini", "resources": ["fini", "finiac", "fini-ac", "fini_ac", "finianticheat", "fini-anticheat", "fini_anticheat"], "confidence": 100 },
+        { "name": "Eagle", "resources": ["eagle", "eagleac", "eagle-ac", "eagle_ac", "eagleanticheat", "eagle-anticheat", "eagle_anticheat"], "confidence": 100 },
+        { "name": "Pegasus", "resources": ["pegasus", "pegasusac", "pegasus-ac", "pegasus_ac", "pegasusanticheat", "pegasus-anticheat", "pegasus_anticheat"], "confidence": 100 },
+        { "name": "Reverce", "resources": ["reverce", "reverceac", "reverce-ac", "reverce_ac", "reverceanticheat", "reverce-anticheat", "reverce_anticheat"], "confidence": 100 },
+        { "name": "Moonguard", "resources": ["moonguard", "moon-guard", "moon_guard", "moonguardac", "moonguard-ac", "moonguard_ac"], "confidence": 100 },
+        { "name": "Reaper V4", "resources": ["reaper", "reaper-v4", "reaper_v4", "reaperac", "reaper-ac", "reaper_ac", "reaperanticheat", "reaper-anticheat", "reaper_anticheat"], "confidence": 100 },
+        { "name": "Anticheese", "resources": ["anticheese", "anti-cheese", "anticheeseac", "anticheese-ac", "anticheese_ac"], "confidence": 100 },
+        { "name": "Ruxo", "resources": ["ruxo", "ruxoac", "ruxo-ac", "ruxo_ac", "ruxoanticheat", "ruxo-anticheat", "ruxo_anticheat"], "confidence": 100 },
+        { "name": "Chocohax", "resources": ["chocohax", "chocohaxac", "chocohax-ac", "chocohax_ac", "chocohaxanticheat", "chocohax-anticheat", "chocohax_anticheat"], "confidence": 100 },
+        { "name": "Fire", "resources": ["fire", "fireac", "fire-ac", "fire_ac", "fireanticheat", "fire-anticheat", "fire_anticheat"], "confidence": 100 },
+        { "name": "Wx", "resources": ["wx", "wxac", "wx-ac", "wx_ac", "wxanticheat", "wx-anticheat", "wx_anticheat"], "confidence": 100 },
+        { "name": "icarus", "resources": ["icarus", "icarusac", "icarus-ac", "icarus_ac", "icarusanticheat", "icarus-anticheat", "icarus_anticheat"], "confidence": 100 },
+        { "name": "seed", "resources": ["seed", "seedac", "seed-ac", "seed_ac", "seedanticheat", "seed-anticheat", "seed_anticheat"], "confidence": 100 },
+        { "name": "Eagle", "resources": ["eagle", "eagleac", "eagle-ac", "eagle_ac", "eagleanticheat", "eagle-anticheat", "eagle_anticheat"], "confidence": 100 },
+        { "name": "WaveShield", "resources": ["WaveShield"], "confidence": 100 },
+        { "name": "ZgegFramework", "resources": ["ZgegFramework"], "confidence": 100 }
+    ]
+}
